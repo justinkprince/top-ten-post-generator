@@ -1,0 +1,139 @@
+# WordPress Plugin .gitignore
+
+# WordPress Core Files
+wp-config.php
+wp-content/uploads/
+wp-content/blogs.dir/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/cache/
+wp-content/cache/supercache/
+
+# WordPress debugging files
+wp-content/debug.log
+debug.log
+error_log
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.project
+.settings/
+.buildpath
+
+# Node.js and NPM
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+package-lock.json
+yarn.lock
+
+# Build Tools and Dependencies
+/vendor/
+composer.lock
+/bower_components/
+.sass-cache/
+*.map
+
+# Logs
+*.log
+logs/
+
+# Runtime and Cache
+*.cache
+cache/
+tmp/
+temp/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Backup Files
+*.bak
+*.backup
+*.sql
+*.tar.gz
+*.zip
+
+# Plugin-specific ignores
+# Uncomment if you use these tools
+
+# Gulp
+# gulpfile.js
+# gulp/
+
+# Webpack
+# webpack.config.js
+# webpack/
+# dist/
+
+# Grunt
+# Gruntfile.js
+# grunt/
+
+# SCSS/SASS source files (if you compile to CSS)
+# /assets/scss/
+# /assets/sass/
+
+# Development and testing files
+/tests/
+/test/
+phpunit.xml
+phpunit.xml.dist
+.phpunit.result.cache
+
+# Security and sensitive files
+wp-config-local.php
+local-config.php
+.htaccess
+.htpasswd
+
+# Version control
+.svn/
+.git/
+.gitattributes
+
+# Plugin development artifacts
+*.orig
+*.rej
+.merge_file_*
+
+# Documentation build files
+/docs/_build/
+/docs/build/
+
+# Translation files (uncomment if you want to ignore compiled translations)
+# *.mo
+# *.pot
+
+# Plugin zip files for distribution
+*.zip
+/releases/
+/dist/
+
+# Local development configuration
+wp-cli.local.yml
